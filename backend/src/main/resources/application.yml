@@ -1,0 +1,12 @@
+spring:
+  jackson:
+    serialization:
+      write-enums-using-index: true
+
+eshop:
+  data-dir: data
+  jwt:
+    key: "demo-secret-key-change-in-production-32chars"
+    issuer: "eshop-dev"
+    audience: "eshop-frontend"
+    expiry-minutes: 60
